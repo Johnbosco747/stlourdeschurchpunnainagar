@@ -1,0 +1,4077 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Church Information | Church of Our Lady of Lourdes</title>
+
+    <meta name="description"
+        content="Discover church history, Holy Mass details, parish activities and other information about the Church of Our Lady of Lourdes, Punnai Nagar, Nagercoil.">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* ROOT VARIABLES */
+
+        :root {
+            --navy: #101820;
+            --gold: #d6ad65;
+            --light-gold: #f4dfb0;
+            --cream: #fffaf0;
+            --text: #333;
+            --dark-gold: #a47a36;
+            --card-border: #e8d6b2;
+        }
+
+        /* GENERAL RESET */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--cream);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+
+        .custom-navbar {
+            background: rgba(16, 24, 32, 0.98);
+            padding: 12px 5%;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+            border-bottom: 1px solid rgba(214, 173, 101, 0.4);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .navbar-brand img {
+            height: 68px;
+            width: 68px;
+            object-fit: contain;
+            border-radius: 50%;
+            border: 2px solid var(--gold);
+            padding: 3px;
+        }
+
+        .brand-name {
+            color: white;
+            font-family: 'Cinzel', serif;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .navbar-nav {
+            align-items: center;
+        }
+
+        .navbar-nav .nav-link {
+            color: #eee !important;
+            font-size: 14px;
+            font-weight: 500;
+            margin: 0 9px;
+            position: relative;
+            transition: 0.3s;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: 0.3s;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--light-gold) !important;
+        }
+
+        .navbar-nav .nav-link:hover::after,
+        .navbar-nav .nav-link.active::after {
+            width: 100%;
+        }
+
+        .navbar-toggler {
+            border: 1px solid var(--gold);
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: 0 0 0 0.2rem rgba(214, 173, 101, 0.25);
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1);
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 570px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 65px 20px;
+
+            background:
+                linear-gradient(90deg,
+                    rgba(20, 15, 10, 0.68),
+                    rgba(255, 255, 255, 0.12),
+                    rgba(20, 15, 10, 0.55)),
+                url('./poater.jpg');
+
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .hero-content {
+            max-width: 950px;
+            animation: appear 1.3s ease;
+        }
+
+        .hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(34px, 6vw, 65px);
+            color: white;
+            font-weight: 700;
+            line-height: 1.4;
+            text-shadow: 2px 4px 15px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero h1 span {
+            color: var(--light-gold);
+        }
+
+        .gold-line {
+            width: 100px;
+            height: 3px;
+            background: var(--gold);
+            margin: 24px auto;
+            border-radius: 10px;
+        }
+
+        /* CARD CONTAINER */
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 35px;
+            padding: 50px 5%;
+            width: 100%;
+            align-items: stretch;
+            background: var(--cream);
+        }
+
+        /* INDIVIDUAL CARDS */
+
+        .card-container .card {
+            width: 100%;
+            height: 100%;
+            border: 1px solid var(--card-border);
+            border-radius: 15px;
+            overflow: hidden;
+            background: #fffdf8;
+            box-shadow: 0 5px 20px rgba(102, 88, 63, 0.12);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .card-container .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(100, 75, 35, 0.2);
+        }
+
+        .card-img-top {
+            display: block;
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 22px;
+        }
+
+        .card-title {
+            color: #66583f;
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+
+        .card-text {
+            color: #756b5b;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        /* CARD LIST */
+
+        .card-container .list-group-item {
+            background: #fffdf7;
+            color: #66583f;
+            border-color: #eee3d0;
+            padding: 12px 22px;
+            font-size: 13px;
+        }
+
+        /* CARD LINKS */
+
+        .card-link {
+            display: inline-block;
+            color: #a68142;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            margin-right: 12px;
+            transition: 0.3s;
+        }
+
+        .card-link:hover {
+            color: #66502c;
+            text-decoration: underline;
+        }
+
+        /* ANIMATION */
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 991px) {
+
+            .custom-navbar {
+                padding: 10px 4%;
+            }
+
+            .navbar-brand img {
+                height: 55px;
+                width: 55px;
+            }
+
+            .brand-name {
+                font-size: 13px;
+            }
+
+            .navbar-nav {
+                align-items: flex-start;
+                padding: 15px 0;
+            }
+
+            .card-container {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 25px;
+                padding: 35px 4%;
+            }
+
+            .hero {
+                min-height: 480px;
+            }
+        }
+
+        @media (max-width: 576px) {
+
+            .hero {
+                min-height: 450px;
+                padding: 40px 12px;
+            }
+
+            .card-container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+                padding: 25px 18px;
+            }
+
+            .card-img-top {
+                height: 210px;
+            }
+
+            .card-body {
+                padding: 20px;
+            }
+        }
+
+        /* REDUCED MOTION */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+
+        }
+    </style>
+
+    <style>
+        :root {
+            --navy: #101820;
+            --gold: #d6ad65;
+            --light-gold: #f4dfb0;
+            --cream: #fffaf0;
+            --ivory: #f8f3e8;
+            --white: #ffffff;
+            --text: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--cream);
+            color: var(--text);
+        }
+
+        /* NAVBAR */
+
+        .custom-navbar {
+            background: rgba(16, 24, 32, .98);
+            padding: 12px 5%;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, .2);
+            border-bottom: 1px solid rgba(214, 173, 101, .4);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .navbar-brand img {
+            height: 68px;
+            width: 68px;
+            object-fit: contain;
+            border-radius: 50%;
+            border: 2px solid var(--gold);
+            padding: 3px;
+        }
+
+        .brand-name {
+            color: white;
+            font-family: 'Cinzel', serif;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .navbar-nav {
+            align-items: center;
+        }
+
+        .navbar-nav .nav-link {
+            color: #eee !important;
+            font-size: 13px;
+            font-weight: 500;
+            margin: 0 7px;
+            position: relative;
+            transition: .3s;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: .3s;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--light-gold) !important;
+        }
+
+        .navbar-nav .nav-link:hover::after,
+        .navbar-nav .nav-link.active::after {
+            width: 100%;
+        }
+
+        .navbar-toggler {
+            border: 1px solid var(--gold);
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1);
+        }
+
+        /* HERO */
+
+        .hero {
+            position: relative;
+            min-height: 480px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 65px 20px;
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .hero-image {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            z-index: -2;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg,
+                    rgba(20, 15, 10, .72),
+                    rgba(20, 15, 10, .28),
+                    rgba(20, 15, 10, .65));
+            z-index: -1;
+        }
+
+        .hero-content {
+            position: relative;
+            width: 100%;
+            max-width: 950px;
+            color: white;
+            animation: appear 1.3s ease;
+        }
+
+        .hero-small {
+            color: #fff0ca;
+            font-size: 13px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(34px, 6vw, 65px);
+            color: white;
+            font-weight: 700;
+            line-height: 1.4;
+            text-shadow: 2px 4px 15px rgba(0, 0, 0, .7);
+        }
+
+        .hero h1 span {
+            color: var(--light-gold);
+        }
+
+        .hero-description {
+            color: white;
+            font-size: 15px;
+            line-height: 2;
+            margin-top: 20px;
+            text-shadow: 1px 2px 5px black;
+        }
+
+        .gold-line {
+            width: 100px;
+            height: 3px;
+            background: var(--gold);
+            margin: 24px auto;
+            border-radius: 10px;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: linear-gradient(135deg, #e5c27f, #b68a43);
+            color: #17130d;
+            padding: 13px 30px;
+            border-radius: 40px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: .3s;
+            font-size: 13px;
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-5px);
+            background: white;
+            color: #17130d;
+        }
+
+        /* COMMON DASHBOARD */
+
+        .dashboard {
+            max-width: 1250px;
+            margin: auto;
+            padding: 55px 20px;
+        }
+
+        .dashboard-header {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeDown 1s ease;
+        }
+
+        .dashboard-header .tag {
+            display: inline-block;
+            padding: 7px 20px;
+            border: 1px solid var(--gold);
+            border-radius: 30px;
+            color: #997332;
+            font-size: 10px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .dashboard-header h2 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(25px, 4vw, 42px);
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .dashboard-header h2 span {
+            color: #bd9148;
+        }
+
+        .dashboard-header p {
+            color: #777;
+            margin-top: 12px;
+            font-size: 13px;
+        }
+
+        /* STAT CARDS */
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            position: relative;
+            overflow: hidden;
+            padding: 27px;
+            border-radius: 18px;
+            background: var(--navy);
+            color: white;
+            box-shadow: 0 10px 30px #10182020;
+            transition: .4s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 18px 35px #10182035;
+        }
+
+        .stat-card::after {
+            content: "";
+            position: absolute;
+            width: 130px;
+            height: 130px;
+            border: 1px solid #d6ad6540;
+            border-radius: 50%;
+            right: -40px;
+            top: -40px;
+        }
+
+        .stat-card .icon {
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .stat-card h3 {
+            color: var(--gold);
+            font-size: 11px;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        .stat-card h2 {
+            font-size: 30px;
+            margin-top: 8px;
+            font-weight: 700;
+        }
+
+        .stat-card p {
+            font-size: 11px;
+            color: #c4c4c4;
+            margin-top: 5px;
+        }
+
+        /* CONTENT GRID */
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .panel {
+            background: rgba(255, 255, 255, .9);
+            border: 1px solid #e8d9bd;
+            border-radius: 20px;
+            padding: 28px;
+            box-shadow: 0 8px 25px #1018200b;
+            animation: fadeUp .8s ease;
+        }
+
+        .panel-title {
+            font-family: 'Cinzel', serif;
+            font-size: 19px;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 25px;
+        }
+
+        .panel-title span {
+            color: #bd9148;
+        }
+
+        /* AGE BARS */
+
+        .age-item {
+            margin-bottom: 21px;
+        }
+
+        .age-info {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            font-size: 11px;
+            margin-bottom: 8px;
+        }
+
+        .age-info strong {
+            color: #a77c37;
+            white-space: nowrap;
+        }
+
+        .progress {
+            width: 100%;
+            height: 9px;
+            background: #eee8dc;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0;
+            background: linear-gradient(90deg, #9c7130, #e4c47e);
+            border-radius: 20px;
+            animation: growBar 1.5s ease forwards;
+        }
+
+        @keyframes growBar {
+            to {
+                width: var(--percentage);
+            }
+        }
+
+        /* AGE DOUGHNUT */
+
+        .age-chart-container {
+            width: 100%;
+            max-width: 330px;
+            height: 280px;
+            margin: auto;
+            position: relative;
+        }
+
+        /* TABLE */
+
+        .table-panel {
+            margin-top: 25px;
+        }
+
+        .table-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 22px;
+        }
+
+        .search-box {
+            padding: 10px 16px;
+            border: 1px solid #e2d3b7;
+            border-radius: 30px;
+            outline: none;
+            font-family: inherit;
+            font-size: 12px;
+            width: 230px;
+            background: #fffaf0;
+        }
+
+        .search-box:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px #d6ad6520;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        .age-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+        }
+
+        .age-table thead {
+            background: var(--navy);
+            color: var(--gold);
+        }
+
+        .age-table th {
+            padding: 16px;
+            text-align: left;
+            font-size: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+
+        .age-table td {
+            padding: 14px 16px;
+            border-bottom: 1px solid #eee8dc;
+            font-size: 12px;
+        }
+
+        .age-table tbody tr {
+            transition: .3s;
+        }
+
+        .age-table tbody tr:hover {
+            background: #fff5df;
+        }
+
+        .category {
+            display: inline-block;
+            padding: 5px 13px;
+            background: #f4dfb0;
+            color: #74521e;
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: 600;
+        }
+
+        .percentage {
+            color: #a77c37;
+            font-weight: 700;
+        }
+
+        .total-row {
+            background: var(--navy);
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        .total-row td {
+            border: none;
+        }
+
+        /* VOTER DASHBOARD */
+
+        .voter-section {
+            max-width: 900px;
+            margin: 45px auto;
+            padding: 30px;
+            background: linear-gradient(145deg, #ffffff, #fffaf0);
+            border: 1px solid #eadfc9;
+            border-radius: 20px;
+            box-shadow: 0 12px 35px rgba(16, 24, 32, .08);
+        }
+
+        .voter-heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .voter-tag {
+            display: inline-block;
+            color: #a77c37;
+            font-size: 9px;
+            letter-spacing: 2px;
+            border: 1px solid var(--gold);
+            border-radius: 20px;
+            padding: 6px 14px;
+            margin-bottom: 12px;
+        }
+
+        .voter-heading h2 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(18px, 3vw, 24px);
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        .voter-heading h2 span {
+            color: #bd9148;
+        }
+
+        .voter-heading p {
+            font-size: 11px;
+            color: #99815c;
+            letter-spacing: 1px;
+            margin-top: 8px;
+        }
+
+        .voter-dashboard {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 45px;
+        }
+
+        /* ONLY ONE VOTER CHART */
+
+        .voter-chart-container {
+            width: 230px;
+            height: 230px;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .voter-chart-center {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            pointer-events: none;
+        }
+
+        .voter-chart-center h2 {
+            font-size: 25px;
+            font-weight: 700;
+            color: var(--navy);
+            margin: 0 0 4px;
+        }
+
+        .voter-chart-center span {
+            font-size: 8px;
+            letter-spacing: 1.5px;
+            color: #99815c;
+        }
+
+        /* VOTER CARDS */
+
+        .voter-details {
+            flex: 1;
+            max-width: 300px;
+        }
+
+        .voter-card {
+            padding: 14px 16px;
+            background: white;
+            border: 1px solid #eee5d6;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            transition: .3s ease;
+        }
+
+        .voter-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(16, 24, 32, .08);
+        }
+
+        .voter-card-top {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            color: #777;
+        }
+
+        .voter-card .dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+        }
+
+        .voter-dot {
+            background: #e5c78b;
+        }
+
+        .nonvoter-dot {
+            background: #a77b39;
+        }
+
+        .voter-card h3 {
+            font-size: 23px;
+            color: var(--navy);
+            margin: 5px 0;
+            font-weight: 700;
+        }
+
+        .voter-progress {
+            width: 100%;
+            height: 5px;
+            background: #f0eadf;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 6px;
+        }
+
+        .voter-progress span {
+            display: block;
+            height: 100%;
+            background: linear-gradient(90deg, #bd9148, #e5c78b);
+            border-radius: 10px;
+        }
+
+        .voter-progress .nonvoter-fill {
+            background: linear-gradient(90deg, #8c622c, #c49a53);
+        }
+
+        .voter-card small {
+            font-size: 10px;
+            color: #999;
+        }
+
+        /* SUMMARY */
+
+        .voter-summary {
+            padding: 15px;
+            border-radius: 12px;
+            background: var(--navy);
+            color: white;
+        }
+
+        .voter-summary span {
+            font-size: 9px;
+            letter-spacing: 1px;
+            color: var(--gold);
+        }
+
+        .voter-summary h3 {
+            font-size: 25px;
+            color: var(--light-gold);
+            margin: 5px 0;
+        }
+
+        .voter-summary p {
+            font-size: 10px;
+            color: #ccc;
+            margin: 0;
+        }
+
+        /* FOOTER */
+
+        .dashboard-footer {
+            text-align: center;
+            padding: 30px 10px 0;
+            color: #888;
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+
+        footer {
+            background: #080e14;
+            color: #ddd;
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 2px solid var(--gold);
+        }
+
+        footer h3 {
+            font-family: 'Cinzel', serif;
+            color: var(--light-gold);
+            font-size: 19px;
+        }
+
+        footer p {
+            font-size: 11px;
+            margin-top: 10px;
+            color: #aaa;
+        }
+
+        /* ANIMATIONS */
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 991px) {
+            .custom-navbar {
+                padding: 10px 4%;
+            }
+
+            .navbar-brand img {
+                width: 55px;
+                height: 55px;
+            }
+
+            .brand-name {
+                font-size: 13px;
+            }
+
+            .navbar-nav {
+                align-items: flex-start;
+                padding: 15px 0;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                min-height: 420px;
+                padding: 40px 12px;
+            }
+
+            .hero-small {
+                font-size: 11px;
+                letter-spacing: 3px;
+            }
+
+            .hero-description {
+                font-size: 13px;
+            }
+
+            .dashboard {
+                padding: 35px 12px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-card {
+                padding: 22px;
+            }
+
+            .panel {
+                padding: 19px 14px;
+            }
+
+            .table-header {
+                align-items: stretch;
+            }
+
+            .search-box {
+                width: 100%;
+            }
+
+            .age-chart-container {
+                height: 260px;
+            }
+
+            .voter-section {
+                margin: 25px 12px;
+                padding: 20px 14px;
+            }
+
+            .voter-dashboard {
+                flex-direction: column;
+                gap: 22px;
+            }
+
+            .voter-chart-container {
+                width: 210px;
+                height: 210px;
+            }
+
+            .voter-details {
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="home.html">
+
+                <img src="./og_logo-removebg-preview.png" alt="Church Logo">
+
+                <span class="brand-name">
+                    ST. LOURDES MARY CHURCH
+                </span>
+
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="history.html">History</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="mass.html">Holy Mass</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="info.html">Information</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="anbiam.html">Anbiam</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pg.html">Photo Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="coir.html">Coir Group</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="loc.html">Location</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="org.html">organisations</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>
+                <span>Information</span>
+            </h1>
+
+            <div class="gold-line"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INFORMATION CARDS -->
+
+    <main>
+
+        <div class="card-container">
+
+            <!-- CARD 1: CHURCH HISTORY -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Church Image" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Church History</h5>
+
+                    <p class="card-text">
+                        Discover the inspiring history of the Church of Our Lady
+                        of Lourdes, Punnai Nagar, and explore its beautiful
+                        journey of faith since its establishment.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Early History</li>
+                    <li class="list-group-item">Church Development</li>
+                    <li class="list-group-item">Our Parish Legacy</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="history.html" class="card-link">Read More</a>
+                    <a href="history.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2: HOLY MASS DETAILS -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Holy Mass" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Holy Mass Details</h5>
+
+                    <p class="card-text">
+                        Join us in prayer and worship. Find the Holy Mass
+                        schedules, special celebrations and important
+                        liturgical services of our parish.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Sunday Mass</li>
+                    <li class="list-group-item">Daily Mass</li>
+                    <li class="list-group-item">Special Celebrations</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="mass.html" class="card-link">Read More</a>
+                    <a href="mass.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 3: PARISH ACTIVITIES -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Parish Activities" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Parish Activities</h5>
+
+                    <p class="card-text">
+                        Explore the spiritual, cultural and charitable activities
+                        of our parish community and discover how our members
+                        grow together in faith and unity.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Parish Celebrations</li>
+                    <li class="list-group-item">Youth Activities</li>
+                    <li class="list-group-item">Community Services</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="activities.html" class="card-link">Read More</a>
+                    <a href="activities.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 4: PARISH ACTIVITIES -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Parish Activities" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Parish Activities</h5>
+
+                    <p class="card-text">
+                        Explore the spiritual, cultural and charitable activities
+                        of our parish community and discover how our members
+                        grow together in faith and unity.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Parish Celebrations</li>
+                    <li class="list-group-item">Youth Activities</li>
+                    <li class="list-group-item">Community Services</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="activities.html" class="card-link">Read More</a>
+                    <a href="activities.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 5: PARISH ACTIVITIES -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Parish Activities" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Parish Activities</h5>
+
+                    <p class="card-text">
+                        Explore the spiritual, cultural and charitable activities
+                        of our parish community and discover how our members
+                        grow together in faith and unity.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Parish Celebrations</li>
+                    <li class="list-group-item">Youth Activities</li>
+                    <li class="list-group-item">Community Services</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="activities.html" class="card-link">Read More</a>
+                    <a href="activities.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 6: PARISH ACTIVITIES -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Parish Activities" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Parish Activities</h5>
+
+                    <p class="card-text">
+                        Explore the spiritual, cultural and charitable activities
+                        of our parish community and discover how our members
+                        grow together in faith and unity.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Parish Celebrations</li>
+                    <li class="list-group-item">Youth Activities</li>
+                    <li class="list-group-item">Community Services</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="activities.html" class="card-link">Read More</a>
+                    <a href="activities.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 7: PARISH ACTIVITIES -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Parish Activities" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Parish Activities</h5>
+
+                    <p class="card-text">
+                        Explore the spiritual, cultural and charitable activities
+                        of our parish community and discover how our members
+                        grow together in faith and unity.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Parish Celebrations</li>
+                    <li class="list-group-item">Youth Activities</li>
+                    <li class="list-group-item">Community Services</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="activities.html" class="card-link">Read More</a>
+                    <a href="activities.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 8: PARISH ACTIVITIES -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Parish Activities" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Parish Activities</h5>
+
+                    <p class="card-text">
+                        Explore the spiritual, cultural and charitable activities
+                        of our parish community and discover how our members
+                        grow together in faith and unity.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Parish Celebrations</li>
+                    <li class="list-group-item">Youth Activities</li>
+                    <li class="list-group-item">Community Services</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="activities.html" class="card-link">Read More</a>
+                    <a href="activities.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 9: PARISH ACTIVITIES -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Parish Activities" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Parish Activities</h5>
+
+                    <p class="card-text">
+                        Explore the spiritual, cultural and charitable activities
+                        of our parish community and discover how our members
+                        grow together in faith and unity.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Parish Celebrations</li>
+                    <li class="list-group-item">Youth Activities</li>
+                    <li class="list-group-item">Community Services</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="activities.html" class="card-link">Read More</a>
+                    <a href="activities.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 10: PARISH ACTIVITIES -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Parish Activities" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Parish Activities</h5>
+
+                    <p class="card-text">
+                        Explore the spiritual, cultural and charitable activities
+                        of our parish community and discover how our members
+                        grow together in faith and unity.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Parish Celebrations</li>
+                    <li class="list-group-item">Youth Activities</li>
+                    <li class="list-group-item">Community Services</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="activities.html" class="card-link">Read More</a>
+                    <a href="activities.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 11: PARISH ACTIVITIES -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Parish Activities" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Parish Activities</h5>
+
+                    <p class="card-text">
+                        Explore the spiritual, cultural and charitable activities
+                        of our parish community and discover how our members
+                        grow together in faith and unity.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Parish Celebrations</li>
+                    <li class="list-group-item">Youth Activities</li>
+                    <li class="list-group-item">Community Services</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="activities.html" class="card-link">Read More</a>
+                    <a href="activities.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 12: PARISH ACTIVITIES -->
+
+            <div class="card">
+
+                <img src="./church.jpg" class="card-img-top" alt="Parish Activities" loading="lazy">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">Parish Activities</h5>
+
+                    <p class="card-text">
+                        Explore the spiritual, cultural and charitable activities
+                        of our parish community and discover how our members
+                        grow together in faith and unity.
+                    </p>
+
+                </div>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">Parish Celebrations</li>
+                    <li class="list-group-item">Youth Activities</li>
+                    <li class="list-group-item">Community Services</li>
+
+                </ul>
+
+                <div class="card-body">
+
+                    <a href="activities.html" class="card-link">Read More</a>
+                    <a href="activities.html" class="card-link">Explore</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- PARISH STATISTICS -->
+
+    <main class="dashboard">
+
+        <div class="dashboard-header">
+
+            <div class="tag">PARISH COMMUNITY</div>
+
+            <h2>Our Parish <span>Statistics</span></h2>
+
+            <p>Age-wise population distribution of our parish community</p>
+
+        </div>
+
+        <!-- STATISTIC CARDS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <div class="icon">👥</div>
+                <h3>TOTAL POPULATION</h3>
+                <h2 class="counter" data-target="1531">0</h2>
+                <p>Total registered members</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="icon">👨‍👩‍👧‍👦</div>
+                <h3>LARGEST AGE GROUP</h3>
+                <h2>Adults</h2>
+                <p>675 members · 44%</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="icon">📊</div>
+                <h3>AGE CATEGORIES</h3>
+                <h2 class="counter" data-target="7">0</h2>
+                <p>Different age groups</p>
+            </div>
+
+        </div>
+
+        <!-- AGE DISTRIBUTION AND AGE GRAPH -->
+
+        <div class="content-grid">
+
+            <div class="panel">
+
+                <h2 class="panel-title">
+                    Age <span>Distribution</span>
+                </h2>
+
+                <div id="ageBars"></div>
+
+            </div>
+
+            <div class="panel">
+
+                <h2 class="panel-title">
+                    Population <span>Overview</span>
+                </h2>
+
+                <div class="age-chart-container">
+                    <canvas id="ageChart"></canvas>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- AGE RECORDS TABLE -->
+
+        <div class="panel table-panel">
+
+            <div class="table-header">
+
+                <h2 class="panel-title" style="margin:0">
+                    Detailed <span>Age Records</span>
+                </h2>
+
+                <input type="text" id="searchInput" class="search-box" placeholder="Search age group...">
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table class="age-table" id="ageTable">
+
+                    <thead>
+                        <tr>
+                            <th onclick="sortTable(0)">Age Group ↕</th>
+                            <th onclick="sortTable(1)">Category ↕</th>
+                            <th onclick="sortTable(2)">Members ↕</th>
+                            <th onclick="sortTable(3)">Percentage ↕</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tableBody"></tbody>
+
+                    <tfoot>
+                        <tr class="total-row">
+                            <td colspan="2">TOTAL POPULATION</td>
+                            <td id="totalNumber">1531</td>
+                            <td>100%</td>
+                        </tr>
+                    </tfoot>
+
+                </table>
+
+            </div>
+        </div>
+
+        <!-- VOTERS AND NON-VOTERS DASHBOARD -->
+
+        <br>
+        <h1 class="main-heading">2. Voters and Non-Voters:</h1>
+
+        <section class="voter-section">
+
+            <div class="voter-heading">
+
+
+                <span class="voter-tag">PARISH ELECTION STATISTICS</span>
+
+                <h2>
+                    Classification of
+                    <span>Voters & Non-Voters</span>
+                </h2>
+
+                <p>Parish Member Voting Statistics</p>
+
+            </div>
+
+            <div class="voter-dashboard">
+
+                <!-- ONLY ONE VOTER DOUGHNUT GRAPH -->
+
+                <div class="voter-chart-container">
+
+                    <canvas id="ringChart"></canvas>
+
+                    <div class="voter-chart-center">
+                        <h2 id="voterTotal">1,528</h2>
+                        <span>TOTAL MEMBERS</span>
+                    </div>
+
+                </div>
+
+                <!-- VOTER INFORMATION -->
+
+                <div class="voter-details">
+
+                    <div class="voter-card">
+
+                        <div class="voter-card-top">
+                            <span class="dot voter-dot"></span>
+                            <span>Voters</span>
+                        </div>
+
+                        <h3>1,251</h3>
+
+                        <div class="voter-progress">
+                            <span style="width:81.9%"></span>
+                        </div>
+
+                        <small>81.9% of total members</small>
+
+                    </div>
+
+                    <div class="voter-card">
+
+                        <div class="voter-card-top">
+                            <span class="dot nonvoter-dot"></span>
+                            <span>Non-Voters</span>
+                        </div>
+
+                        <h3>277</h3>
+
+                        <div class="voter-progress">
+                            <span class="nonvoter-fill" style="width:18.1%"></span>
+                        </div>
+
+                        <small>18.1% of total members</small>
+
+                    </div>
+
+                    <div class="voter-summary">
+
+                        <span>OVERALL PARTICIPATION</span>
+
+                        <h3>81.9%</h3>
+
+                        <p>Members participated in voting</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <div class="dashboard-footer">
+            ST. LOURDES MARY CHURCH · PUNNAI NAGAR · NAGERCOIL
+        </div>
+
+    </main>
+
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CHART.JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        .profile-container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 35px 15px;
+            font-family: 'Poppins', sans-serif;
+            color: #39332c;
+        }
+
+        .main-heading {
+            font-size: 25px;
+            font-weight: 600;
+            color: #704d3d;
+            margin-bottom: 8px;
+        }
+
+        .sub-heading {
+            font-size: 17px;
+            color: #795b4a;
+            margin-bottom: 25px;
+        }
+
+        .profile-section {
+            margin-bottom: 55px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #76513f;
+            margin-bottom: 22px;
+        }
+
+        /* POPULATION CHART */
+
+        .chart-card {
+            background: #fff;
+            border: 1px solid #e9e0d3;
+            border-radius: 14px;
+            padding: 25px 22px 18px;
+            box-shadow: 0 8px 25px rgba(50, 40, 25, .06);
+        }
+
+        .chart-title {
+            text-align: center;
+            font-size: 20px;
+            color: #956044;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .chart-wrapper {
+            position: relative;
+            width: 100%;
+            height: 380px;
+        }
+
+        /* MARITAL STATUS TABLE */
+
+        .table-card {
+            background: white;
+            border: 1px solid #e7dfd2;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(50, 40, 25, .06);
+        }
+
+        .marital-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        .marital-table thead {
+            background: linear-gradient(90deg, #c98c48, #b87932);
+            color: white;
+        }
+
+        .marital-table th {
+            padding: 15px 12px;
+            font-weight: 600;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        .marital-table td {
+            padding: 10px 12px;
+            border: 1px solid #ded6c9;
+            color: #38332e;
+        }
+
+        .marital-table tbody tr:nth-child(odd) {
+            background: #e9dfce;
+        }
+
+        .marital-table tbody tr:nth-child(even) {
+            background: #f4f5f3;
+        }
+
+        .marital-table tbody tr:hover {
+            background: #f8e8c9;
+            transition: .25s;
+        }
+
+        .group-name {
+            font-weight: 600;
+            color: #66594d;
+            width: 28%;
+        }
+
+        .category-name {
+            width: 36%;
+        }
+
+        .number-cell,
+        .percent-cell {
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .table-note {
+            padding: 12px 15px;
+            color: #8b7967;
+            font-size: 11px;
+            background: #fffaf0;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 650px) {
+            .profile-container {
+                padding: 25px 10px;
+            }
+
+            .main-heading {
+                font-size: 21px;
+            }
+
+            .sub-heading {
+                font-size: 15px;
+            }
+
+            .section-title {
+                font-size: 17px;
+            }
+
+            .chart-card {
+                padding: 18px 10px;
+            }
+
+            .chart-title {
+                font-size: 17px;
+            }
+
+            .chart-wrapper {
+                height: 300px;
+            }
+
+            .table-card {
+                overflow-x: auto;
+            }
+
+            .marital-table {
+                min-width: 650px;
+                font-size: 12px;
+            }
+
+            .marital-table th,
+            .marital-table td {
+                padding: 10px;
+            }
+        }
+    </style>
+
+    <!-- PARISH MEMBERS PROFILE -->
+
+    <section class="profile-container">
+
+        <h1 class="main-heading">3. Parish Members Profile:</h1>
+
+        <!-- 3.1 POPULATION STRUCTURE -->
+
+        <section class="profile-section">
+
+            <h2 class="sub-heading">3.1 Population Structure:</h2>
+
+            <div class="chart-card">
+
+                <h3 class="chart-title">Population Structure</h3>
+
+                <div class="chart-wrapper">
+                    <canvas id="populationChart"></canvas>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 3.2 MARITAL STATUS -->
+
+        <section class="profile-section">
+
+            <h2 class="section-title">3.2 Marital Status:</h2>
+
+            <div class="table-card">
+
+                <table class="marital-table">
+
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Marital Status</th>
+                            <th>Number of<br>Individuals</th>
+                            <th>Percent</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td class="group-name" rowspan="5">Marital Status</td>
+                            <td>Unmarried</td>
+                            <td class="number-cell">466</td>
+                            <td class="percent-cell">32</td>
+                        </tr>
+
+                        <tr>
+                            <td>Married</td>
+                            <td class="number-cell">979</td>
+                            <td class="percent-cell">66</td>
+                        </tr>
+
+                        <tr>
+                            <td>Widowed</td>
+                            <td class="number-cell">27</td>
+                            <td class="percent-cell">2</td>
+                        </tr>
+
+                        <tr>
+                            <td>Divorced (Civil)</td>
+                            <td class="number-cell">1</td>
+                            <td class="percent-cell">0</td>
+                        </tr>
+
+                        <tr>
+                            <td>Separated</td>
+                            <td class="number-cell">1</td>
+                            <td class="percent-cell">0</td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="2" class="group-name">
+                                If married, Spouse is not a Catholic
+                            </td>
+                            <td class="number-cell">1</td>
+                            <td class="percent-cell">-</td>
+                        </tr>
+
+                        <tr>
+                            <td class="group-name" rowspan="3">Other Religion</td>
+                            <td>Hindu</td>
+                            <td class="number-cell">1</td>
+                            <td class="percent-cell">-</td>
+                        </tr>
+
+                        <tr>
+                            <td>Muslim</td>
+                            <td class="number-cell">-</td>
+                            <td class="percent-cell">-</td>
+                        </tr>
+
+                        <tr>
+                            <td>Others</td>
+                            <td class="number-cell">-</td>
+                            <td class="percent-cell">-</td>
+                        </tr>
+
+                        <tr>
+                            <td class="group-name" rowspan="2">Other Denomination</td>
+                            <td>CSI</td>
+                            <td class="number-cell">-</td>
+                            <td class="percent-cell">-</td>
+                        </tr>
+
+                        <tr>
+                            <td>Others</td>
+                            <td class="number-cell">-</td>
+                            <td class="percent-cell">-</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+                <div class="table-note">
+                    Parish Members Profile – St. Lourdes Mary Church
+                </div>
+
+            </div>
+
+        </section>
+
+    </section>
+
+
+
+    <style>
+        /* EMPLOYMENT AND EDUCATION TABLES */
+
+        .profile-data-section {
+            max-width: 1050px;
+            margin: 0 auto 55px;
+            padding: 0 15px;
+            font-family: 'Poppins', sans-serif;
+            color: #39332c;
+        }
+
+        .profile-data-heading {
+            font-size: 20px;
+            font-weight: 600;
+            color: #76513f;
+            margin-bottom: 22px;
+        }
+
+        .profile-data-card {
+            background: #fff;
+            border: 1px solid #e7dfd2;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(50, 40, 25, .06);
+        }
+
+        .profile-data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        .profile-data-table thead {
+            background: linear-gradient(90deg, #c98c48, #b87932);
+            color: white;
+        }
+
+        .profile-data-table th {
+            padding: 14px 12px;
+            text-align: center;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .profile-data-table td {
+            padding: 8px 12px;
+            border: 1px solid #ded6c9;
+            color: #38332e;
+            vertical-align: middle;
+        }
+
+        .profile-data-table tbody tr:nth-child(odd) {
+            background: #e9dfce;
+        }
+
+        .profile-data-table tbody tr:nth-child(even) {
+            background: #f4f5f3;
+        }
+
+        .profile-data-table tbody tr:hover {
+            background: #f8e8c9;
+            transition: .25s;
+        }
+
+        .profile-group {
+            font-weight: 600;
+            color: #66594d !important;
+            background: #eee5d5;
+            width: 23%;
+        }
+
+        .profile-category {
+            width: 47%;
+        }
+
+        .profile-number,
+        .profile-percent {
+            text-align: center;
+            font-weight: 500;
+            width: 15%;
+        }
+
+        .profile-total-row {
+            font-weight: 700;
+            background: #e4d3b6 !important;
+        }
+
+        .profile-total-row td {
+            color: #624522;
+        }
+
+        .profile-data-note {
+            padding: 11px 15px;
+            color: #8b7967;
+            font-size: 11px;
+            background: #fffaf0;
+        }
+
+        @media(max-width: 650px) {
+            .profile-data-section {
+                padding: 0 10px;
+            }
+
+            .profile-data-heading {
+                font-size: 17px;
+            }
+
+            .profile-data-card {
+                overflow-x: auto;
+            }
+
+            .profile-data-table {
+                min-width: 680px;
+                font-size: 12px;
+            }
+
+            .profile-data-table th,
+            .profile-data-table td {
+                padding: 9px 10px;
+            }
+        }
+    </style>
+
+
+    <!-- 3.3 EMPLOYMENT STATUS -->
+
+    <section class="profile-data-section">
+
+        <h2 class="profile-data-heading">
+            3.3 Employment Status:
+        </h2>
+
+        <div class="profile-data-card">
+
+            <table class="profile-data-table">
+
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Employment Status</th>
+                        <th>Number of<br>Individuals</th>
+                        <th>Percent</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <!-- CURRENT ACTIVITY STATUS -->
+
+                    <tr>
+                        <td class="profile-group" rowspan="15">
+                            Current Activity Status
+                        </td>
+                        <td class="profile-category">Casual wage labour</td>
+                        <td class="profile-number">120</td>
+                        <td class="profile-percent">8</td>
+                    </tr>
+
+                    <tr>
+                        <td>Government Sector</td>
+                        <td class="profile-number">30</td>
+                        <td class="profile-percent">2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Private Sector</td>
+                        <td class="profile-number">267</td>
+                        <td class="profile-percent">18</td>
+                    </tr>
+
+                    <tr>
+                        <td>Self Employed</td>
+                        <td class="profile-number">221</td>
+                        <td class="profile-percent">14</td>
+                    </tr>
+
+                    <tr>
+                        <td>Household Chores</td>
+                        <td class="profile-number">288</td>
+                        <td class="profile-percent">19</td>
+                    </tr>
+
+                    <tr>
+                        <td>Unpaid family labour</td>
+                        <td class="profile-number">1</td>
+                        <td class="profile-percent">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Unemployed</td>
+                        <td class="profile-number">30</td>
+                        <td class="profile-percent">2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Infant</td>
+                        <td class="profile-number">54</td>
+                        <td class="profile-percent">3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Student</td>
+                        <td class="profile-number">304</td>
+                        <td class="profile-percent">20</td>
+                    </tr>
+
+                    <tr>
+                        <td>Too young to work</td>
+                        <td class="profile-number">-</td>
+                        <td class="profile-percent">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Retired</td>
+                        <td class="profile-number">92</td>
+                        <td class="profile-percent">5</td>
+                    </tr>
+
+                    <tr>
+                        <td>Too old to work</td>
+                        <td class="profile-number">104</td>
+                        <td class="profile-percent">7</td>
+                    </tr>
+
+                    <tr>
+                        <td>Unable to work due to physical or mental disability</td>
+                        <td class="profile-number">-</td>
+                        <td class="profile-percent">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Others</td>
+                        <td class="profile-number">5</td>
+                        <td class="profile-percent">0</td>
+                    </tr>
+
+                    <tr class="profile-total-row">
+                        <td>Total</td>
+                        <td class="profile-number">1528</td>
+                        <td class="profile-percent">100</td>
+                    </tr>
+
+                    <!-- GOVERNMENT SECTOR -->
+
+                    <tr>
+                        <td class="profile-group" rowspan="2">
+                            If Government Sector
+                        </td>
+                        <td>State Government</td>
+                        <td class="profile-number">27</td>
+                        <td class="profile-percent">90</td>
+                    </tr>
+
+                    <tr>
+                        <td>Central Government</td>
+                        <td class="profile-number">3</td>
+                        <td class="profile-percent">10</td>
+                    </tr>
+
+                    <!-- PRIVATE SECTOR -->
+
+                    <tr>
+                        <td class="profile-group" rowspan="5">
+                            If Private Sector
+                        </td>
+                        <td>Educational Institutions</td>
+                        <td class="profile-number">65</td>
+                        <td class="profile-percent">27</td>
+                    </tr>
+
+                    <tr>
+                        <td>IT</td>
+                        <td class="profile-number">121</td>
+                        <td class="profile-percent">50</td>
+                    </tr>
+
+                    <tr>
+                        <td>Production</td>
+                        <td class="profile-number">36</td>
+                        <td class="profile-percent">15</td>
+                    </tr>
+
+                    <tr>
+                        <td>Transport/Automobile</td>
+                        <td class="profile-number">5</td>
+                        <td class="profile-percent">2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Others</td>
+                        <td class="profile-number">13</td>
+                        <td class="profile-percent">6</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <div class="profile-data-note">
+                Employment Profile – St. Lourdes Mary Church
+            </div>
+
+        </div>
+
+    </section>
+
+    <style>
+        .parish-report {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px 15px;
+            font-family: 'Poppins', sans-serif;
+            color: #303030;
+        }
+
+        /* SECTION HEADINGS */
+        .report-heading {
+            font-family: 'Cinzel', serif;
+            font-size: 21px;
+            color: #101820;
+            font-weight: 700;
+            margin: 30px 0 15px;
+        }
+
+        .report-heading span {
+            color: #b77b2e;
+        }
+
+        /* TABLE WRAPPER */
+        .report-table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            border: 1px solid #e8d9bd;
+            box-shadow: 0 6px 20px rgba(16, 24, 32, 0.07);
+        }
+
+        /* TABLE */
+        .report-table {
+            width: 100%;
+            min-width: 600px;
+            border-collapse: collapse;
+            background: #fff;
+            font-size: 12px;
+        }
+
+        /* TABLE HEADER */
+        .report-table thead {
+            background: linear-gradient(120deg, #a96920, #d49a4d);
+            color: #fff;
+        }
+
+        .report-table th {
+            padding: 12px 10px;
+            text-align: center;
+            font-size: 11px;
+            letter-spacing: .4px;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, .15);
+        }
+
+        /* TABLE CELLS */
+        .report-table td {
+            padding: 10px 12px;
+            border: 1px solid #e2d8c8;
+            line-height: 1.6;
+            vertical-align: middle;
+        }
+
+        /* ALTERNATING ROWS */
+        .report-table tbody tr:nth-child(odd) {
+            background: #f1e7d7;
+        }
+
+        .report-table tbody tr:nth-child(even) {
+            background: #f7f8f6;
+        }
+
+        .report-table tbody tr:hover {
+            background: #f8e5c4;
+            transition: .25s ease;
+        }
+
+        /* GROUP CELLS */
+        .report-table .group-cell {
+            background: #e8dcc7 !important;
+            color: #5b452b;
+            font-weight: 700;
+            text-align: left;
+            vertical-align: middle;
+            min-width: 145px;
+            border-right: 2px solid #d6ad65;
+        }
+
+        /* NUMBERS AND PERCENTAGES */
+        .report-table .number-cell,
+        .report-table .percent-cell {
+            text-align: center;
+            font-weight: 600;
+            white-space: nowrap;
+            width: 115px;
+        }
+
+        /* TOTAL ROW */
+        .report-table .total-row {
+            background: #e5d2b2 !important;
+            font-weight: 700;
+            color: #68451e;
+        }
+
+        .report-table .total-row td {
+            border-top: 2px solid #c49a53;
+        }
+
+        /* REPORT NOTE */
+        .report-note {
+            text-align: center;
+            font-size: 11px;
+            color: #8b7658;
+            margin: 20px 0;
+            letter-spacing: .4px;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 600px) {
+            .parish-report {
+                padding: 12px 8px;
+                margin: 15px auto;
+            }
+
+            .report-heading {
+                font-size: 17px;
+                margin: 24px 0 12px;
+            }
+
+            .report-table {
+                font-size: 11px;
+                min-width: 550px;
+            }
+
+            .report-table th,
+            .report-table td {
+                padding: 8px 7px;
+            }
+
+            .report-table .group-cell {
+                min-width: 115px;
+            }
+        }
+    </style>
+
+    <section class="parish-report">
+
+        <!-- 3.4 EDUCATION STATUS -->
+
+        <h2 class="report-heading">
+            3.4 <span>Education Status</span>
+        </h2>
+
+        <div class="report-table-wrapper">
+            <table class="report-table">
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Education Status</th>
+                        <th>Number of Individuals</th>
+                        <th>Percent</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <!-- EDUCATION QUALIFICATION -->
+
+                    <tr>
+                        <td class="group-cell" rowspan="15">
+                            Education<br>Qualification
+                        </td>
+                        <td>Never been to School</td>
+                        <td class="number-cell">11</td>
+                        <td class="percent-cell">1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Kindergarten / Pre-Primary</td>
+                        <td class="number-cell">18</td>
+                        <td class="percent-cell">2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Primary</td>
+                        <td class="number-cell">106</td>
+                        <td class="percent-cell">7</td>
+                    </tr>
+
+                    <tr>
+                        <td>Middle School</td>
+                        <td class="number-cell">178</td>
+                        <td class="percent-cell">12</td>
+                    </tr>
+
+                    <tr>
+                        <td>High School</td>
+                        <td class="number-cell">156</td>
+                        <td class="percent-cell">11</td>
+                    </tr>
+
+                    <tr>
+                        <td>Higher Secondary</td>
+                        <td class="number-cell">158</td>
+                        <td class="percent-cell">11</td>
+                    </tr>
+
+                    <tr>
+                        <td>ITI, Certificate Courses</td>
+                        <td class="number-cell">33</td>
+                        <td class="percent-cell">2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Diploma / PG Diploma</td>
+                        <td class="number-cell">66</td>
+                        <td class="percent-cell">4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Graduate</td>
+                        <td class="number-cell">275</td>
+                        <td class="percent-cell">19</td>
+                    </tr>
+
+                    <tr>
+                        <td>Post-Graduation</td>
+                        <td class="number-cell">122</td>
+                        <td class="percent-cell">8</td>
+                    </tr>
+
+                    <tr>
+                        <td>Educational Degree (B.Ed / M.Ed / B.P.Ed / M.P.Ed)</td>
+                        <td class="number-cell">94</td>
+                        <td class="percent-cell">6</td>
+                    </tr>
+
+                    <tr>
+                        <td>Professional UG Diploma</td>
+                        <td class="number-cell">30</td>
+                        <td class="percent-cell">2</td>
+                    </tr>
+
+                    <tr>
+                        <td>M.Phil / Ph.D / Post Doc</td>
+                        <td class="number-cell">46</td>
+                        <td class="percent-cell">3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Others</td>
+                        <td class="number-cell">6</td>
+                        <td class="percent-cell">0</td>
+                    </tr>
+
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td class="number-cell">1474</td>
+                        <td class="percent-cell">100</td>
+                    </tr>
+
+                    <!-- PROFESSIONAL UG DEGREE -->
+
+                    <tr>
+                        <td class="group-cell" rowspan="11">
+                            Professional<br>UG Degree
+                        </td>
+                        <td>AYUSH - BAMS / BNYS / BUMS / BSMS / BHMS</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>CA / CFA / CMA etc.,</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dental - BDS</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Engineering</td>
+                        <td class="number-cell">130</td>
+                        <td class="percent-cell">95</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fisheries / Agriculture / Horticulture / Forestry</td>
+                        <td class="number-cell">1</td>
+                        <td class="percent-cell">1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Law</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Medicine - MBBS</td>
+                        <td class="number-cell">5</td>
+                        <td class="percent-cell">4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Veterinary Science &amp; Animal Husbandry</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            Paramedical - Nursing / Pharmacy / Physiotherapy /
+                            Occupational Therapy / BASLP / Allied Health Sciences
+                        </td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Others</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td class="number-cell">136</td>
+                        <td class="percent-cell">100</td>
+                    </tr>
+
+                    <!-- PROFESSIONAL PG DEGREE -->
+
+                    <tr>
+                        <td class="group-cell" rowspan="11">
+                            Professional<br>PG Degree
+                        </td>
+                        <td>AYUSH - BAMS / BNYS / BUMS / BSMS / BHMS</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>CA / CFA / CMA etc.,</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dental - BDS</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Engineering</td>
+                        <td class="number-cell">37</td>
+                        <td class="percent-cell">95</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fisheries / Agriculture / Horticulture / Forestry</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Law</td>
+                        <td class="number-cell">1</td>
+                        <td class="percent-cell">2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Medicine - MBBS</td>
+                        <td class="number-cell">1</td>
+                        <td class="percent-cell">3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Veterinary Science &amp; Animal Husbandry</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            Paramedical - Nursing / Pharmacy / Physiotherapy /
+                            Occupational Therapy / BASLP / Allied Health Sciences
+                        </td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Others</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td class="number-cell">39</td>
+                        <td class="percent-cell">100</td>
+                    </tr>
+
+                    <!-- TYPE OF INSTITUTION -->
+
+                    <tr>
+                        <td class="group-cell" rowspan="3">
+                            Type of<br>Institution
+                        </td>
+                        <td>Catholic</td>
+                        <td class="number-cell">212</td>
+                        <td class="percent-cell">71</td>
+                    </tr>
+
+                    <tr>
+                        <td>Non-Catholic</td>
+                        <td class="number-cell">88</td>
+                        <td class="percent-cell">29</td>
+                    </tr>
+
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td class="number-cell">300</td>
+                        <td class="percent-cell">100</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- 3.5 MIGRATION STATUS -->
+
+        <h2 class="report-heading">
+            3.5 <span>Migration Status</span>
+        </h2>
+
+        <div class="report-table-wrapper">
+            <table class="report-table">
+
+                <thead>
+                    <tr>
+                        <th>Migration Status</th>
+                        <th>Number of Individuals</th>
+                        <th>Percent</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Resident</td>
+                        <td class="number-cell">1462</td>
+                        <td class="percent-cell">99</td>
+                    </tr>
+
+                    <tr>
+                        <td>Current Migrant within India</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Current Migrant outside India</td>
+                        <td class="number-cell">10</td>
+                        <td class="percent-cell">1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Return Migrant Within India</td>
+                        <td class="number-cell">1</td>
+                        <td class="percent-cell">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Return Migrant Outside India</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Student Migrant outside India</td>
+                        <td class="number-cell">1</td>
+                        <td class="percent-cell">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Student Migrant within India</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td class="number-cell">1474</td>
+                        <td class="percent-cell">100</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- 3.6 PERSONAL IDS -->
+
+        <h2 class="report-heading">
+            3.6 <span>Personal IDs</span>
+        </h2>
+
+        <div class="report-table-wrapper">
+            <table class="report-table">
+
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Personal IDs</th>
+                        <th>Number of Individuals</th>
+                        <th>Percent</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td class="group-cell" rowspan="6">
+                            Type of ID Card
+                        </td>
+                        <td>Aadhar Card</td>
+                        <td class="number-cell">1442</td>
+                        <td class="percent-cell">94</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pan Card</td>
+                        <td class="number-cell">1196</td>
+                        <td class="percent-cell">78</td>
+                    </tr>
+
+                    <tr>
+                        <td>Election ID Card</td>
+                        <td class="number-cell">1249</td>
+                        <td class="percent-cell">81</td>
+                    </tr>
+
+                    <tr>
+                        <td>RSBY / Health Card</td>
+                        <td class="number-cell">9</td>
+                        <td class="percent-cell">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>MGNREGS Card</td>
+                        <td class="number-cell">-</td>
+                        <td class="percent-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>None</td>
+                        <td class="number-cell">3</td>
+                        <td class="percent-cell">0</td>
+                    </tr>
+
+                    <tr class="total-row">
+                        <td colspan="2">Bank Account</td>
+                        <td class="number-cell">1356</td>
+                        <td class="percent-cell">94</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- 3.7 PENSION STATUS -->
+
+        <h2 class="report-heading">
+            3.7 <span>Pension Status</span>
+        </h2>
+
+        <div class="report-table-wrapper">
+            <table class="report-table">
+
+                <thead>
+                    <tr>
+                        <th colspan="2">Pension Status</th>
+                        <th>Number of Individuals</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr class="total-row">
+                        <td colspan="2">
+                            Total Number of Members Availing Pension
+                        </td>
+                        <td class="number-cell">104</td>
+                    </tr>
+
+                    <tr>
+                        <td class="group-cell" rowspan="9">
+                            Type of Pension
+                        </td>
+                        <td>Disability Pension</td>
+                        <td class="number-cell">5</td>
+                    </tr>
+
+                    <tr>
+                        <td>Widow Pension</td>
+                        <td class="number-cell">3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Old age Pension</td>
+                        <td class="number-cell">13</td>
+                    </tr>
+
+                    <tr>
+                        <td>Destitute Pension</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Retirement Pension</td>
+                        <td class="number-cell">18</td>
+                    </tr>
+
+                    <tr>
+                        <td>Welfare fund Board Pension</td>
+                        <td class="number-cell">5</td>
+                    </tr>
+
+                    <tr>
+                        <td>Employee Provident Pension</td>
+                        <td class="number-cell">62</td>
+                    </tr>
+
+                    <tr>
+                        <td>Family Pension</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Other Pension</td>
+                        <td class="number-cell">1</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+
+
+        <!-- 3.8 DISABILITY STATUS -->
+
+        <h2 class="report-heading">
+            3.8 <span>Disability Status</span>
+        </h2>
+
+        <div class="report-table-wrapper">
+            <table class="report-table">
+
+                <thead>
+                    <tr>
+                        <th colspan="2">Disability Status</th>
+                        <th>Number of Individuals</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr class="total-row">
+                        <td colspan="2">Disabled</td>
+                        <td class="number-cell">17</td>
+                    </tr>
+
+                    <!-- TYPE OF DISABILITY -->
+
+                    <tr>
+                        <td class="group-cell" rowspan="22">
+                            Type of<br>Disability
+                        </td>
+                        <td>Blindness</td>
+                        <td class="number-cell">3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Low Vision</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Leprosy Cured Person</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Hearing Impairment</td>
+                        <td class="number-cell">2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Loco motor Disability</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dwarfism</td>
+                        <td class="number-cell">1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Mental Illness</td>
+                        <td class="number-cell">3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Autism</td>
+                        <td class="number-cell">1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cerebral Palsy</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Muscular Dystrophy</td>
+                        <td class="number-cell">4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Chronic Neurological Condition</td>
+                        <td class="number-cell">3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Learning Disabilities</td>
+                        <td class="number-cell">1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Multiple Sclerosis</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Speech and Language Disability</td>
+                        <td class="number-cell">3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Thalassemia</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Haemophilia</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sickle Cell Disease</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Multiple Disabilities</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Acid Attack Victim</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Parkinson's Disease</td>
+                        <td class="number-cell">-</td>
+                    </tr>
+
+                    <tr>
+                        <td>Down Syndrome</td>
+                        <td class="number-cell">1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Others</td>
+                        <td class="number-cell">1</td>
+                    </tr>
+
+                    <!-- ADDITIONAL INFORMATION -->
+
+                    <tr class="total-row">
+                        <td colspan="2">Have UDID Card</td>
+                        <td class="number-cell">15</td>
+                    </tr>
+
+                    <tr class="total-row">
+                        <td colspan="2">Have a Special Caretaker</td>
+                        <td class="number-cell">3</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+
+
+        <!-- 3.9 RELIGIOUS HISTORY -->
+
+        <h2 class="report-heading">
+            3.9 <span>Religious History</span>
+        </h2>
+
+        <div class="report-table-wrapper">
+            <table class="report-table">
+
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Religious History</th>
+                        <th>Number of Individuals</th>
+                        <th>Percent</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr class="total-row">
+                        <td colspan="2">Catholic Individuals</td>
+                        <td class="number-cell">1525</td>
+                        <td class="percent-cell">100</td>
+                    </tr>
+
+                    <tr class="total-row">
+                        <td colspan="2">Non-Catholic Individuals</td>
+                        <td class="number-cell">3</td>
+                        <td class="percent-cell">0</td>
+                    </tr>
+
+                    <!-- RECEIVED SACRAMENTS -->
+
+                    <tr>
+                        <td class="group-cell" rowspan="6">
+                            Received<br>Sacraments
+                        </td>
+                        <td>Baptism</td>
+                        <td class="number-cell">1515</td>
+                        <td class="percent-cell">99</td>
+                    </tr>
+
+                    <tr>
+                        <td>Holy Communion</td>
+                        <td class="number-cell">1372</td>
+                        <td class="percent-cell">89</td>
+                    </tr>
+
+                    <tr>
+                        <td>Confirmation</td>
+                        <td class="number-cell">1285</td>
+                        <td class="percent-cell">84</td>
+                    </tr>
+
+                    <tr>
+                        <td>Marriage</td>
+                        <td class="number-cell">1007</td>
+                        <td class="percent-cell">65</td>
+                    </tr>
+
+                    <tr>
+                        <td>Anointing of the Sick</td>
+                        <td class="number-cell">3</td>
+                        <td class="percent-cell">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Not Received Any Sacraments</td>
+                        <td class="number-cell">7</td>
+                        <td class="percent-cell">0</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+        <!-- FOOTER NOTE -->
+
+        <p class="report-note">
+            Parish Community Profile · St. Lourdes Mary Church · Punnai Nagar
+        </p>
+
+    </section>
+
+
+
+
+    <!-- POPULATION BAR GRAPH -->
+
+    <script>
+        const populationData = {
+            labels: ["0-1", "2-12", "13-18", "19-29", "30-59", "60-75", "75+"],
+
+            datasets: [
+                {
+                    label: "Female",
+                    data: [13, 84, 60, 130, 340, 140, 23],
+                    backgroundColor: "#bd477d",
+                    barPercentage: 0.72,
+                    categoryPercentage: 0.68
+                },
+                {
+                    label: "Male",
+                    data: [7, 75, 50, 116, 332, 125, 33],
+                    backgroundColor: "#527eae",
+                    barPercentage: 0.72,
+                    categoryPercentage: 0.68
+                }
+            ]
+        };
+
+        const valueLabelPlugin = {
+            id: "valueLabels",
+
+            afterDatasetsDraw(chart) {
+                const { ctx } = chart;
+                ctx.save();
+
+                chart.data.datasets.forEach((dataset, datasetIndex) => {
+                    const meta = chart.getDatasetMeta(datasetIndex);
+
+                    meta.data.forEach((bar, index) => {
+                        ctx.fillStyle = "#514638";
+                        ctx.font = "600 12px Poppins";
+                        ctx.textAlign = "center";
+                        ctx.textBaseline = "bottom";
+
+                        ctx.fillText(dataset.data[index], bar.x, bar.y - 7);
+                    });
+                });
+
+                ctx.restore();
+            }
+        };
+
+        new Chart(document.getElementById("populationChart"), {
+            type: "bar",
+            data: populationData,
+            plugins: [valueLabelPlugin],
+
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+
+                layout: {
+                    padding: {
+                        top: 15
+                    }
+                },
+
+                plugins: {
+                    legend: {
+                        position: "bottom",
+                        labels: {
+                            usePointStyle: true,
+                            pointStyle: "rect",
+                            padding: 15,
+                            font: {
+                                family: "Poppins",
+                                size: 12
+                            }
+                        }
+                    },
+
+                    tooltip: {
+                        backgroundColor: "#101820",
+                        titleColor: "#f4dfb0",
+                        bodyColor: "#ffffff",
+                        padding: 10,
+                        cornerRadius: 7
+                    }
+                },
+
+                scales: {
+                    x: {
+                        grid: {
+                            display: false
+                        },
+                        ticks: {
+                            color: "#777",
+                            font: {
+                                family: "Poppins",
+                                size: 11
+                            }
+                        }
+                    },
+
+                    y: {
+                        beginAtZero: true,
+                        max: 400,
+
+                        ticks: {
+                            stepSize: 50,
+                            color: "#777"
+                        },
+
+                        grid: {
+                            color: "rgba(120, 100, 75, .10)"
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+
+
+    <style>
+        .parish-report-2 {
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 25px 18px;
+            font-family: 'Poppins', sans-serif;
+            color: #303030;
+        }
+
+        .report-heading-2 {
+            font-family: 'Cinzel', serif;
+            font-size: 23px;
+            color: #101820;
+            font-weight: 700;
+            margin: 35px 0 18px;
+        }
+
+        .report-heading-2 span {
+            color: #b77b2e;
+        }
+
+        .report-table-wrap-2 {
+            width: 100%;
+            overflow-x: auto;
+            margin-bottom: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 25px rgba(16, 24, 32, .08);
+        }
+
+        .report-table-2 {
+            width: 100%;
+            min-width: 620px;
+            border-collapse: collapse;
+            background: #fff;
+            font-size: 13px;
+        }
+
+        .report-table-2 thead {
+            background: linear-gradient(120deg, #a96920, #d49a4d);
+            color: white;
+        }
+
+        .report-table-2 th {
+            padding: 13px 12px;
+            text-align: center;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: .4px;
+        }
+
+        .report-table-2 td {
+            padding: 9px 12px;
+            border: 1px solid #e2d8c8;
+            line-height: 1.6;
+        }
+
+        .report-table-2 tbody tr:nth-child(odd) {
+            background: #f1e7d7;
+        }
+
+        .report-table-2 tbody tr:nth-child(even) {
+            background: #f7f8f6;
+        }
+
+        .report-table-2 tbody tr:hover {
+            background: #f8e5c4;
+            transition: .25s ease;
+        }
+
+        .report-table-2 .group-cell {
+            background: #e8dcc7;
+            color: #5b452b;
+            font-weight: 700;
+            vertical-align: middle;
+            min-width: 155px;
+        }
+
+        .report-table-2 .number-cell,
+        .report-table-2 .percent-cell {
+            text-align: center;
+            font-weight: 500;
+            white-space: nowrap;
+            width: 140px;
+        }
+
+        .report-table-2 .total-row {
+            background: #e5d2b2 !important;
+            font-weight: 700;
+            color: #68451e;
+        }
+
+        .report-table-2 .total-row td {
+            border-top: 2px solid #c49a53;
+        }
+
+        @media(max-width:600px) {
+            .parish-report-2 {
+                padding: 15px 10px;
+            }
+
+            .report-heading-2 {
+                font-size: 19px;
+            }
+
+            .report-table-2 {
+                font-size: 11px;
+            }
+
+            .report-table-2 th,
+            .report-table-2 td {
+                padding: 8px;
+            }
+        }
+    </style>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <h3>St. Lourdes Mary Church</h3>
+        <p>Our Lady of Lourdes Church · Punnai Nagar · Nagercoil</p>
+        <p>© 2026 St. Lourdes Mary Church. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        /* AGE DATA */
+
+        const ageData = [
+            { age: "0–1", category: "Infants", number: 20, percentage: 1 },
+            { age: "2–12", category: "Children", number: 159, percentage: 11 },
+            { age: "13–18", category: "Adolescents", number: 110, percentage: 7 },
+            { age: "19–29", category: "Youth", number: 246, percentage: 16 },
+            { age: "30–59", category: "Adults", number: 675, percentage: 44 },
+            { age: "60–75", category: "Elderly", number: 265, percentage: 17 },
+            { age: "75+", category: "Older Adults", number: 56, percentage: 4 }
+        ];
+
+        const ageTotal = ageData.reduce(
+            (sum, item) => sum + item.number, 0
+        );
+
+        /* ANIMATED COUNTERS */
+
+        document.querySelectorAll(".counter").forEach(counter => {
+
+            const target = Number(counter.dataset.target);
+            const duration = 1500;
+            const startTime = performance.now();
+
+            function updateCounter(now) {
+
+                const progress = Math.min(
+                    (now - startTime) / duration, 1
+                );
+
+                counter.textContent = Math.floor(
+                    target * progress
+                ).toLocaleString("en-IN");
+
+                if (progress < 1) {
+                    requestAnimationFrame(updateCounter);
+                }
+            }
+
+            requestAnimationFrame(updateCounter);
+
+        });
+
+        /* GENERATE AGE BARS */
+
+        const bars = document.getElementById("ageBars");
+
+        ageData.forEach(item => {
+
+            bars.innerHTML += `
+                <div class="age-item">
+
+                    <div class="age-info">
+                        <span>${item.category}</span>
+                        <strong>
+                            ${item.number.toLocaleString("en-IN")}
+                            members (${item.percentage}%)
+                        </strong>
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-fill"
+                            style="--percentage:${item.percentage}%">
+                        </div>
+                    </div>
+
+                </div>
+            `;
+
+        });
+
+        /* GENERATE TABLE */
+
+        const tableBody = document.getElementById("tableBody");
+
+        let currentTableData = [...ageData];
+
+        function renderTable(data) {
+
+            currentTableData = data;
+
+            tableBody.innerHTML = data.map(item => `
+                <tr>
+                    <td>${item.age}</td>
+                    <td>
+                        <span class="category">${item.category}</span>
+                    </td>
+                    <td>${item.number.toLocaleString("en-IN")}</td>
+                    <td class="percentage">${item.percentage}%</td>
+                </tr>
+            `).join("");
+
+        }
+
+        renderTable(ageData);
+
+        document.getElementById("totalNumber").textContent =
+            ageTotal.toLocaleString("en-IN");
+
+        /* SEARCH TABLE */
+
+        document.getElementById("searchInput")
+            .addEventListener("input", function () {
+
+                const value = this.value.toLowerCase();
+
+                const filtered = ageData.filter(item =>
+                    item.age.toLowerCase().includes(value) ||
+                    item.category.toLowerCase().includes(value)
+                );
+
+                renderTable(filtered);
+
+            });
+
+        /* SORT TABLE */
+
+        let ascending = true;
+
+        function sortTable(column) {
+
+            const keys = [
+                "age",
+                "category",
+                "number",
+                "percentage"
+            ];
+
+            const key = keys[column];
+
+            currentTableData.sort((a, b) => {
+
+                if (typeof a[key] === "number") {
+                    return ascending
+                        ? a[key] - b[key]
+                        : b[key] - a[key];
+                }
+
+                return ascending
+                    ? a[key].localeCompare(b[key])
+                    : b[key].localeCompare(a[key]);
+
+            });
+
+            ascending = !ascending;
+            renderTable(currentTableData);
+
+        }
+
+        /* AGE DISTRIBUTION DOUGHNUT GRAPH */
+
+        const ageCanvas = document.getElementById("ageChart");
+
+        new Chart(ageCanvas, {
+
+            type: "doughnut",
+
+            data: {
+
+                labels: ageData.map(item => item.category),
+
+                datasets: [{
+                    data: ageData.map(item => item.number),
+
+                    backgroundColor: [
+                        "#d6ad65",
+                        "#b58b49",
+                        "#e8c987",
+                        "#101820",
+                        "#536477",
+                        "#a5a5a5",
+                        "#e5d7bc"
+                    ],
+
+                    borderWidth: 3,
+                    borderColor: "#ffffff",
+                    hoverOffset: 10
+                }]
+
+            },
+
+            options: {
+
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: "68%",
+
+                animation: {
+                    animateRotate: true,
+                    duration: 1500
+                },
+
+                plugins: {
+
+                    legend: {
+                        position: "bottom",
+
+                        labels: {
+                            usePointStyle: true,
+                            padding: 13,
+
+                            font: {
+                                family: "Poppins",
+                                size: 10
+                            }
+                        }
+                    },
+
+                    tooltip: {
+                        callbacks: {
+                            label: function (context) {
+
+                                const percentage =
+                                    (context.raw / ageTotal * 100).toFixed(1);
+
+                                return ` ${context.label}: ${context.raw} members (${percentage}%)`;
+                            }
+                        }
+                    }
+
+                }
+
+            }
+
+        });
+
+        /* VOTER AND NON-VOTER DOUGHNUT GRAPH */
+
+        const voterValues = [1251, 277];
+
+        const voterTotal = voterValues.reduce(
+            (sum, value) => sum + value, 0
+        );
+
+        document.getElementById("voterTotal").textContent =
+            voterTotal.toLocaleString("en-IN");
+
+        const voterCanvas = document.getElementById("ringChart");
+
+        new Chart(voterCanvas, {
+
+            type: "doughnut",
+
+            data: {
+
+                labels: ["Voters", "Non-Voters"],
+
+                datasets: [{
+
+                    data: voterValues,
+
+                    backgroundColor: [
+                        "#e5c78b",
+                        "#a77b39"
+                    ],
+
+                    borderColor: "#fffaf0",
+                    borderWidth: 5,
+                    borderRadius: 8,
+                    hoverOffset: 10,
+                    spacing: 3
+
+                }]
+
+            },
+
+            options: {
+
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: "76%",
+                rotation: -90,
+
+                animation: {
+                    animateRotate: true,
+                    animateScale: true,
+                    duration: 1600,
+                    easing: "easeOutQuart"
+                },
+
+                plugins: {
+
+                    legend: {
+                        display: false
+                    },
+
+                    tooltip: {
+
+                        backgroundColor: "#101820",
+                        titleColor: "#d6ad65",
+                        bodyColor: "#ffffff",
+                        padding: 12,
+                        cornerRadius: 8,
+
+                        callbacks: {
+
+                            label: function (context) {
+
+                                const percentage =
+                                    (context.raw / voterTotal * 100).toFixed(1);
+
+                                return ` ${context.raw.toLocaleString("en-IN")} members (${percentage}%)`;
+                            }
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+        });
+
+    </script>
+
+
+
+
+
+
+
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CUSTOM JAVASCRIPT -->
+
+    <script>
+
+        // CLOSE MOBILE NAVBAR AFTER CLICKING A LINK
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const navbarLinks = document.querySelectorAll(
+                ".navbar-collapse .nav-link"
+            );
+
+            const navbarMenu = document.getElementById("mainNavbar");
+
+            navbarLinks.forEach(link => {
+
+                link.addEventListener("click", function () {
+
+                    if (
+                        window.innerWidth < 992 &&
+                        navbarMenu.classList.contains("show")
+                    ) {
+
+                        const collapse =
+                            bootstrap.Collapse.getOrCreateInstance(navbarMenu);
+
+                        collapse.hide();
+
+                    }
+
+                });
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
