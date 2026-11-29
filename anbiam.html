@@ -926,6 +926,17 @@
 </style>
 <style id="navbar-rounded-uniform-fix">.custom-navbar .navbar-nav .nav-link{border-radius:999px!important;display:inline-flex!important;width:auto!important;min-height:40px;align-items:center;justify-content:center}.custom-navbar .navbar-nav .nav-link.active{border-radius:999px!important}@media(max-width:1199.98px){.custom-navbar .navbar-nav .nav-link{border-radius:12px!important;display:flex!important;width:100%!important;justify-content:flex-start!important}}</style>
 
+
+<style id="navbar-active-text-color-fix">
+/* Keep Information and Anbiam the same light text color as every other navbar item, including on their own active pages. */
+.custom-navbar .navbar-nav .nav-link.active,
+.custom-navbar .navbar-nav .nav-link.active:hover,
+.custom-navbar .navbar-nav .nav-link.active:focus,
+.custom-navbar .navbar-nav .nav-link.active:focus-visible {
+  color: rgba(255,249,235,.88) !important;
+  -webkit-text-fill-color: rgba(255,249,235,.88) !important;
+}
+</style>
 </head>
 
 <body>
